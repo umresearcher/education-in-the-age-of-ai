@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register a Student Poster | Education in the Age of AI</title>
+<meta name="description" content="Register a student poster for Education in the Age of AI: Challenges and Opportunities for Every Discipline, a symposium at UM-Flint on March 26, 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b2340;--navy-2:#13335a;--maize:#f2c230;--gold-text:#8a6400;--ink:#1c2533;--muted:#5a6577;--line:#dfe3ea;--bg:#eef1f6;--soft:#f3efe4;--req:#a3261b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font-family:Inter,system-ui,sans-serif;color:var(--ink);line-height:1.5}
+a{color:var(--navy-2)}
+.wrap{max-width:760px;margin:0 auto;padding:40px 16px 80px}
+.back{display:inline-block;margin-bottom:16px;font-size:14px;text-decoration:none}
+.back:hover{text-decoration:underline}
+form{display:flex;flex-direction:column;gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 28px}
+.intro{padding:0;overflow:hidden}
+.intro .bar{height:10px;background:var(--navy)}
+.intro .body{padding:32px 32px 28px;display:flex;flex-direction:column;gap:14px}
+.eyebrow{margin:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+h1{margin:0;font-family:Fraunces,Georgia,serif;font-size:clamp(28px,5vw,34px);line-height:1.15;color:var(--navy)}
+.tagline{margin:0;font-family:Fraunces,Georgia,serif;font-size:19px;color:var(--gold-text)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--soft);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:500}
+.chip.due{background:var(--maize);color:var(--navy);font-weight:600}
+.lead{margin:0;font-size:15px;line-height:1.6;color:#3d4757}
+.facts{margin:0;padding-left:20px;font-size:15px;line-height:1.6;color:#3d4757;display:flex;flex-direction:column;gap:6px}
+.callout{margin:0;font-size:14px;line-height:1.55;color:#3d4757;border-left:3px solid var(--maize);padding:4px 0 4px 14px}
+.privacy{margin:0;font-size:14px;line-height:1.55;color:#3d4757;background:var(--soft);border-radius:10px;padding:12px 16px}
+.reqnote{margin:0;font-size:13px;color:var(--req)}
+.section{background:var(--navy);color:#fff;border-radius:14px;padding:18px 28px}
+.section .step{margin:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--maize);font-weight:600}
+.section h2{margin:4px 0 0;font-family:Fraunces,Georgia,serif;font-size:22px}
+.section p{margin:10px 0 0;font-size:14px;line-height:1.6;color:#d5deea}
+fieldset.card{margin:0}
+.q{display:block;font-size:16px;font-weight:600;margin:0 0 4px;padding:0}
+legend.q{float:left;width:100%}
+.help{clear:both;margin:0 0 12px;font-size:14px;line-height:1.55;color:var(--muted)}
+.q + input,.q + textarea{margin-top:10px}
+.star{color:var(--req)}
+input[type=text],input[type=email],textarea{width:100%;border:none;border-bottom:1.5px solid #c9cfd8;padding:8px 2px;font:inherit;font-size:15px;background:transparent;color:var(--ink)}
+input[type=text],input[type=email]{max-width:420px}
+input.wide{max-width:100%}
+textarea{resize:vertical;min-height:96px}
+input:focus,textarea:focus{outline:none;border-bottom-color:var(--navy-2)}
+input:focus-visible[type=radio],input:focus-visible[type=checkbox]{outline:2px solid var(--navy-2);outline-offset:2px}
+.opt{clear:both;display:flex;align-items:center;gap:12px;min-height:44px;font-size:15px;cursor:pointer}
+.opt input{accent-color:var(--navy-2);width:20px;height:20px;margin:0;flex:none}
+.opt.top{align-items:flex-start;line-height:1.5}
+.opt.top input{margin-top:2px}
+.other-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.other-row input[type=text]{flex:1;min-width:160px;max-width:300px}
+.count{font-size:13px;color:var(--muted);text-align:right;margin-top:4px}
+.count.over{color:var(--req);font-weight:600}
+.actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:8px}
+button{background:var(--navy);color:#fff;border:none;border-radius:999px;padding:14px 32px;font:inherit;font-size:15px;font-weight:600;min-height:48px;cursor:pointer}
+button:hover{background:var(--navy-2)}
+button[disabled]{opacity:.6;cursor:wait}
+.contact{margin:0;font-size:14px;color:var(--muted)}
+.status{display:none;border-radius:12px;padding:16px 20px;font-size:15px}
+.status.err{display:block;background:#fbeaea;color:#8a1f17;border:1px solid #efc2bf}
+.thanks{display:none;text-align:center;padding:48px 28px}
+.thanks h2{font-family:Fraunces,Georgia,serif;color:var(--navy);margin:0 0 10px;font-size:26px}
+.thanks p{margin:0 auto;max-width:48ch;color:var(--muted)}
+.hp{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="homepage_v2_revised.html">← Back to the symposium website</a>
+
+<form id="poster-form" novalidate>
+  <div class="card intro">
+    <div class="bar"></div>
+    <div class="body">
+      <p class="eyebrow">Register a Student Poster</p>
+      <h1>Education in the Age of AI</h1>
+      <p class="tagline">Challenges and Opportunities for Every Discipline</p>
+      <div class="chips">
+        <span class="chip">Friday, March 26, 2027</span>
+        <span class="chip">University Center, UM-Flint</span>
+        <span class="chip">Free to attend</span>
+        <span class="chip due">Register by March 15, 2027 to be sure of poster space</span>
+      </div>
+      <p class="lead">Undergraduate and graduate students from any discipline and any institution are invited to present a poster on research or a project involving AI and computing. Work in progress is welcome. A panel of judges will review the posters at the symposium, and awards will recognize outstanding work.</p>
+      <ul class="facts">
+        <li><strong>One poster per student.</strong> You'll need to be at the symposium to present it.</li>
+        <li><strong>Group posters:</strong> one student registers the poster and lists the co-authors.</li>
+        <li><strong>No selection process:</strong> posters registered by March 15, 2027 are guaranteed space. Posters registered after that date are placed as space allows.</li>
+      </ul>
+      <p class="callout">Would you rather join a panel or give a presentation? Use the <a href="call-for-presentations.html">call for presentations and panelists</a> instead.</p>
+      <p class="privacy"><strong>Your privacy:</strong> Any information you provide will be used only to plan and organize this symposium and will not be used for any other purpose. Responses are shared only with the organizing team.</p>
+      <p class="reqnote">* Required</p>
+    </div>
+  </div>
+
+  <div class="section"><p class="step">About you</p><h2>Let's start with you</h2></div>
+
+  <div class="card">
+    <label class="q" for="name">Name <span class="star">*</span></label>
+    <input id="name" name="name" type="text" autocomplete="name" placeholder="Your answer" required>
+  </div>
+
+  <div class="card">
+    <label class="q" for="email">Email <span class="star">*</span></label>
+    <input id="email" name="email" type="email" autocomplete="email" placeholder="Your answer" required>
+  </div>
+
+  <div class="card">
+    <label class="q" for="inst">Institution <span class="star">*</span></label>
+    <input id="inst" name="institution" type="text" autocomplete="organization" placeholder="Your answer" required>
+  </div>
+
+  <fieldset class="card">
+    <legend class="q">What program are you in? <span class="star">*</span></legend>
+    <label class="opt"><input type="radio" name="program" value="Associate degree" required>Associate degree</label>
+    <label class="opt"><input type="radio" name="program" value="Bachelor's">Bachelor's</label>
+    <label class="opt"><input type="radio" name="program" value="MS">MS</label>
+    <label class="opt"><input type="radio" name="program" value="PhD">PhD</label>
+    <div class="other-row">
+      <label class="opt"><input type="radio" name="program" value="Other" id="program-other">Other:</label>
+      <input type="text" name="program_other" aria-label="Other program" placeholder="Please specify">
+    </div>
+  </fieldset>
+
+  <div class="card">
+    <label class="q" for="major">What is your major (or majors)? <span class="star">*</span></label>
+    <input id="major" name="major" type="text" placeholder="Your answer" required>
+  </div>
+
+  <div class="section"><p class="step">Your poster</p><h2>Tell us about your poster</h2></div>
+
+  <div class="card">
+    <label class="q" for="title">Poster title <span class="star">*</span></label>
+    <p class="help">A working title is fine.</p>
+    <input id="title" name="poster_title" type="text" class="wide" placeholder="Your answer" required>
+  </div>
+
+  <div class="card">
+    <label class="q" for="summary">Short summary <span class="star">*</span></label>
+    <p class="help">What your poster is about and what you found or built, in 150 words or fewer.</p>
+    <textarea id="summary" name="poster_summary" rows="5" placeholder="Your answer" required></textarea>
+    <div class="count" id="count" aria-live="polite">0 / 150 words</div>
+  </div>
+
+  <div class="card">
+    <label class="q" for="coauthors">Co-authors</label>
+    <p class="help">Optional. If this is a group poster, list the other students' names.</p>
+    <input id="coauthors" name="coauthors" type="text" class="wide" placeholder="Your answer">
+  </div>
+
+  <div class="card">
+    <label class="q" for="mentor">Faculty mentors</label>
+    <p class="help">Optional. Names and emails of any faculty members who supervised the work, one per line.</p>
+    <textarea id="mentor" name="faculty_mentors" rows="2" placeholder="Your answer"></textarea>
+  </div>
+
+  <fieldset class="card">
+    <legend class="q">Confirmation <span class="star">*</span></legend>
+    <label class="opt top"><input type="checkbox" name="will_attend" value="Yes" required>I plan to attend the symposium on Friday, March 26, 2027 to present my poster.</label>
+  </fieldset>
+
+  <label class="hp" aria-hidden="true">Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+
+  <div id="status" class="status" role="alert"></div>
+
+  <div class="actions">
+    <button id="submit" type="submit">Register poster</button>
+    <p class="contact">Questions? Contact <a href="mailto:mmani@umich.edu">Professor Murali Mani</a> or <a href="mailto:ngthuy@umich.edu">Thi Nguyen</a>.</p>
+  </div>
+</form>
+
+<div id="thanks" class="card thanks" tabindex="-1">
+  <h2>Thank you!</h2>
+  <p>Your poster is registered. We'll send poster size and setup details before the symposium.</p>
+  <p style="margin-top:20px"><a href="homepage_v2_revised.html">Back to the symposium website</a></p>
+</div>
+</div>
+
+<script>
+// Paste your Google Apps Script web app URL between the quotes (only needed if you use this page instead of Google Forms).
+const SCRIPT_URL = "PASTE_YOUR_WEB_APP_URL_HERE";
+const MAX_WORDS = 150;
+
+const form = document.getElementById('poster-form');
+const statusBox = document.getElementById('status');
+const submitBtn = document.getElementById('submit');
+const summary = document.getElementById('summary');
+const count = document.getElementById('count');
+
+function words(t) { return t.trim() ? t.trim().split(/\s+/).length : 0; }
+
+summary.addEventListener('input', () => {
+  const n = words(summary.value), over = n > MAX_WORDS;
+  count.textContent = n + ' / ' + MAX_WORDS + ' words' + (over ? ' (please shorten)' : '');
+  count.classList.toggle('over', over);
+  summary.setCustomValidity(over ? 'Please keep the summary to 150 words or fewer.' : '');
+});
+
+function syncRequired() {
+  form.program_other.required = document.getElementById('program-other').checked;
+}
+form.querySelectorAll('input[name="program"]').forEach((r) => r.addEventListener('change', syncRequired));
+form.program_other.addEventListener('focus', () => { document.getElementById('program-other').checked = true; syncRequired(); });
+
+function showError(msg) {
+  statusBox.className = 'status err';
+  statusBox.textContent = msg;
+}
+
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  statusBox.className = 'status';
+  syncRequired();
+
+  if (!form.checkValidity()) {
+    const firstBad = form.querySelector(':invalid');
+    showError(words(summary.value) > MAX_WORDS
+      ? 'Please keep the summary to 150 words or fewer, and answer all required questions (marked *).'
+      : 'Please answer all required questions (marked *) and check your email address.');
+    if (firstBad) firstBad.focus();
+    return;
+  }
+  if (form.website.value) return;
+
+  if (!SCRIPT_URL || SCRIPT_URL.indexOf('http') !== 0) {
+    showError('This form is not connected yet. Please contact the organizers.');
+    return;
+  }
+
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Sending…';
+  try {
+    const data = new URLSearchParams(new FormData(form));
+    data.delete('website');
+    await fetch(SCRIPT_URL, { method: 'POST', mode: 'no-cors', body: data });
+    form.style.display = 'none';
+    const thanks = document.getElementById('thanks');
+    thanks.style.display = 'block';
+    thanks.focus();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  } catch (err) {
+    showError('Something went wrong sending your response. Please check your connection and try again.');
+    submitBtn.disabled = false;
+    submitBtn.textContent = 'Register poster';
+  }
+});
+</script>
+</body>
+</html>
