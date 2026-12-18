@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Education in the Age of AI | UM-Flint Symposium</title>
-<meta name="description" content="Education in the Age of AI: a one-day symposium at the University of Michigan–Flint on how every discipline can better use computing and AI. Friday, March 26, 2027.">
+<title>Education in the Age of AI: Challenges and Opportunities for Every Discipline | UM-Flint</title>
+<meta name="description" content="Education in the Age of AI: a one-day symposium at the University of Michigan–Flint on how AI is changing what we teach, how students learn, and how we teach, in every discipline. Friday, March 26, 2027.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -25,8 +25,9 @@ h2{font-size:clamp(1.8rem,3.5vw,2.4rem);color:var(--navy)}
 /* nav */
 nav{position:sticky;top:0;z-index:10;background:rgba(11,35,64,.97);backdrop-filter:blur(6px)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
-nav .brand{color:#fff;font-weight:600;text-decoration:none;font-size:.95rem;white-space:nowrap}
+nav .brand{color:#fff;font-weight:600;text-decoration:none;font-size:.95rem;white-space:nowrap;display:flex;align-items:center;gap:9px}
 nav .brand span{color:var(--maize)}
+nav .brand svg{flex:none}
 nav ul{list-style:none;display:flex;gap:22px;margin:0;padding:0}
 nav ul a{color:#dfe6f0;text-decoration:none;font-size:.9rem}
 nav ul a:hover{color:var(--maize)}
@@ -45,13 +46,21 @@ header.hero{background:radial-gradient(1200px 500px at 85% -10%,#1d4a7c 0%,trans
 .btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:.95rem}
 .btn.primary{background:var(--maize);color:var(--navy)}
 .btn.ghost{border:1px solid rgba(255,255,255,.4);color:#fff}
+.btn.soon{border:1px dashed rgba(255,255,255,.35);color:#b9c5d6;cursor:default}
+.btn.soon small{font-weight:500;color:var(--maize);margin-left:6px}
 .btn:hover{transform:translateY(-1px)}
+.btn.soon:hover{transform:none}
 
 section{padding:80px 0}
 section.alt{background:var(--soft)}
 .two{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:start}
 @media (max-width:820px){.two{grid-template-columns:1fr;gap:20px}}
 .prose p{margin:0 0 16px}
+
+/* triangle */
+.triangle{margin-top:28px;max-width:360px}
+.triangle svg{width:100%;height:auto;display:block}
+.triangle figcaption{font-size:.9rem;color:var(--muted);margin-top:8px}
 
 /* goals */
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:36px}
@@ -60,6 +69,12 @@ section.alt{background:var(--soft)}
 .card h3{font-size:1.2rem;color:var(--navy);margin-bottom:8px}
 .card p{margin:0;color:var(--muted);font-size:.97rem}
 .num{font-family:Fraunces,serif;color:var(--maize);font-size:1.6rem;font-weight:700;line-height:1;margin-bottom:12px;-webkit-text-stroke:.5px var(--navy)}
+
+/* topics */
+.welcome{max-width:68ch;color:var(--ink);margin:18px 0 0}
+.topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:32px}
+.topic-grid .card ul{margin:6px 0 0;padding-left:18px;color:var(--muted);font-size:.95rem;display:flex;flex-direction:column;gap:6px}
+.corner{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:#8a6400;margin-bottom:6px}
 
 /* program */
 .program{margin-top:36px;border-left:2px solid var(--line);padding-left:0}
@@ -71,28 +86,62 @@ section.alt{background:var(--soft)}
 .item p{margin:6px 0 0;color:var(--muted);max-width:68ch}
 .item ul{margin:10px 0 0;padding-left:20px;color:var(--muted)}
 .note{background:var(--card);border:1px dashed #c9c1ad;border-radius:12px;padding:16px 20px;color:var(--muted);font-size:.95rem;margin-top:10px}
+.honorarium{background:var(--soft);border-radius:12px;padding:16px 20px;font-size:.97rem;margin-top:10px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+.honorarium p{margin:0;max-width:60ch}
+.btn.dark{background:var(--navy);color:#fff}
 
 /* audience */
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .chip{background:var(--card);border:1px solid var(--line);padding:9px 15px;border-radius:999px;font-size:.93rem}
 
 /* people */
-.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:32px}
+.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:32px;max-width:760px}
+@media (max-width:560px){.people{grid-template-columns:1fr}}
 .person .role{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
 .person h3{font-size:1.15rem;color:var(--navy);margin:6px 0 4px}
 .person a{font-size:.92rem;word-break:break-all}
 
+/* updates note */
+.update{display:flex;align-items:center;gap:10px;margin-top:22px;font-size:.95rem;color:#d5deea}
+.update .dot{width:8px;height:8px;border-radius:50%;background:var(--maize);flex:none}
+
+/* partners */
+.partners{background:var(--card);border-bottom:1px solid var(--line);padding:40px 0}
+.partners .lead-in{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--muted);margin:0 0 16px}
+.partners ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.partners li{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--bg)}
+.partners li b{display:block;font-family:Fraunces,Georgia,serif;font-size:1.08rem;color:var(--navy);line-height:1.3}
+.partners li span{display:block;font-size:.88rem;color:var(--muted);margin-top:4px}
+.partners .role{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--gold, #8a6400);margin-bottom:6px}
+
+/* committees */
+#committees{background:var(--bg)}
+#contact{background:var(--soft)}
+.committee-intro{max-width:64ch;color:var(--muted);margin:14px 0 0}
+.chair{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px;max-width:760px}
+.chair .role,.committee h3{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600;font-family:Inter,sans-serif;margin:0 0 6px}
+.chair .name{font-family:Fraunces,Georgia,serif;font-size:1.3rem;color:var(--navy);font-weight:700}
+.chair .aff{color:var(--muted);font-size:.95rem;margin-top:2px}
+.committee-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;margin-top:18px}
+@media (max-width:820px){.committee-grid{grid-template-columns:1fr}}
+.committee{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+.committee ul{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
+.committee li b{display:block;color:var(--navy);font-weight:600}
+.committee li span{display:block;color:var(--muted);font-size:.93rem}
+
 footer{background:var(--navy);color:#b9c5d6;padding:36px 0;font-size:.9rem}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
 </style>
 </head>
 <body>
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#top">Education in the Age of <span>AI</span></a>
+    <a class="brand" href="#top"><svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true"><polygon points="11,2 2,18 20,18" fill="none" stroke="#f2c230" stroke-width="2" stroke-linejoin="round"/><circle cx="11" cy="2.5" r="2" fill="#f2c230"/><circle cx="2.5" cy="17.5" r="2" fill="#f2c230"/><circle cx="19.5" cy="17.5" r="2" fill="#f2c230"/></svg>Education in the Age of <span>AI</span></a>
     <ul>
       <li><a href="#about">About</a></li>
+      <li><a href="#topics">Topics</a></li>
       <li><a href="#goals">Goals</a></li>
       <li><a href="#program">Program</a></li>
       <li><a href="#audience">Who should attend</a></li>
@@ -105,90 +154,191 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   <div class="wrap">
     <div class="eyebrow">University of Michigan–Flint · College of Innovation &amp; Technology</div>
     <h1>Education in the Age of AI</h1>
-    <p class="subtitle">How every discipline can better use computing and AI</p>
-    <p class="lead">A one-day symposium on how AI and computing are changing learning, teaching, and research in every field, with colleagues from across disciplines and institutions in Michigan.</p>
+    <p class="subtitle">Challenges and Opportunities for Every Discipline</p>
+    <p class="lead">A one-day symposium on how AI is changing what we teach, how students learn, and how we teach, with colleagues from every discipline and from schools, colleges, and universities across Michigan.</p>
     <div class="facts">
       <div><b>Date</b>Friday, March 26, 2027</div>
       <div><b>Time</b>10:00 a.m. – 3:00 p.m.</div>
       <div><b>Where</b>University Center (UCEN), UM-Flint</div>
-      <div><b>Registration</b>Opens January 2027</div>
+      <div><b>Attendee registration</b>Opens February 2027</div>
     </div>
     <div class="btns">
-      <a class="btn primary" href="#program">See the program</a>
-      <a class="btn ghost" href="#contact">Get involved</a>
+      <a class="btn primary" href="call-for-presentations.html">Call for presentations and panelists</a>
+      <a class="btn ghost" href="register-poster.html">Register a student poster</a>
+      <span class="btn soon" aria-disabled="true">Call for participation<small>Coming in February</small></span>
     </div>
+    <p class="update"><span class="dot" aria-hidden="true"></span>Plans are still taking shape. Please come back to this page for updates to the symposium.</p>
   </div>
 </header>
+
+<section class="partners" aria-label="Symposium partners">
+  <div class="wrap">
+    <p class="lead-in">This symposium is brought to you by</p>
+    <ul>
+      <li><div class="role">Host</div><b>College of Innovation and Technology</b><span>University of Michigan–Flint</span></li>
+      <li><div class="role">In partnership with</div><b>Program in Computing for the Arts and Sciences</b><span>University of Michigan–Ann Arbor</span></li>
+      <li><div class="role">In partnership with</div><b>Thompson Center for Learning and Teaching</b><span>University of Michigan–Flint</span></li>
+    </ul>
+  </div>
+</section>
 
 <section id="about">
   <div class="wrap two">
     <div>
       <div class="eyebrow">About the symposium</div>
       <h2>Bringing the people living through this change into one room</h2>
+      <figure class="triangle" aria-label="Three questions: what we teach, how students learn, how we teach, with AI at the center">
+        <svg viewBox="0 0 360 300" role="img">
+          <title>What we teach, how students learn, how we teach</title>
+          <polygon points="180,52 62,228 298,228" fill="#f3efe4" stroke="#0b2340" stroke-width="2.5" stroke-linejoin="round"/>
+          <text x="180" y="180" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="38" font-weight="700" fill="#0b2340">AI</text>
+          <circle cx="180" cy="52" r="9" fill="#f2c230" stroke="#0b2340" stroke-width="2"/>
+          <circle cx="62" cy="228" r="9" fill="#f2c230" stroke="#0b2340" stroke-width="2"/>
+          <circle cx="298" cy="228" r="9" fill="#f2c230" stroke="#0b2340" stroke-width="2"/>
+          <text x="180" y="22" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#0b2340">What we teach</text>
+          <text x="180" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" letter-spacing="1.5" fill="#8a6400">CONTENT</text>
+          <text x="8" y="262" text-anchor="start" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#0b2340">How students learn</text>
+          <text x="8" y="279" text-anchor="start" font-family="Inter, sans-serif" font-size="11" letter-spacing="1.5" fill="#8a6400">STUDENTS</text>
+          <text x="352" y="262" text-anchor="end" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#0b2340">How we teach</text>
+          <text x="352" y="279" text-anchor="end" font-family="Inter, sans-serif" font-size="11" letter-spacing="1.5" fill="#8a6400">TEACHING</text>
+        </svg>
+      </figure>
     </div>
     <div class="prose">
-      <p>AI and computing are increasingly used across every field of study at the university. They are changing how students learn, how faculty teach, and how research is conducted. We are interested in how AI and computing <strong>can serve every discipline</strong>.</p>
-      <p>This symposium creates space for discussion both within and across disciplines. Faculty and students can compare notes with colleagues in their own field and learn from colleagues in very different ones, at UM-Flint and at other institutions across Michigan.</p>
-      <p>The symposium is designed for every discipline. We welcome perspectives from the sciences, humanities, social sciences, education, business, health, the arts, and beyond.</p>
+      <p>AI is changing <strong>what we teach</strong>, <strong>how students learn</strong>, and <strong>how we teach</strong>. In every field, it raises questions about which learning goals still matter and which matter less, how students study and do research, and whether to avoid AI in our courses, adopt it fully, or use it in limited ways.</p>
+      <p>We want to explore both the <strong>opportunities</strong> AI opens up and the <strong>challenges</strong> it raises. Voices that question or push back on its use are as welcome as those that embrace it, and stories of what went wrong are as useful as stories of what went right.</p>
+      <p>This symposium creates space for discussion both within and across disciplines. Faculty, staff, and students can compare notes with colleagues in their own field and learn from colleagues in very different ones, at UM-Flint and at schools, colleges, and universities across Michigan.</p>
+      <p>The symposium is designed for every discipline. We welcome perspectives from the sciences, humanities, social sciences, education, business, health, the arts, and beyond, and from K-12 teachers and administrators as well as higher education.</p>
     </div>
   </div>
 </section>
 
-<section id="goals" class="alt">
+<section id="topics" class="alt">
+  <div class="wrap">
+    <div class="eyebrow">Topics</div>
+    <h2>What we hope to hear about</h2>
+    <p class="welcome">We welcome your experiences with AI as a teacher, faculty member, student, staff member, or administrator: case studies, observations, research studies, theories, and best practices. Successes and failures are equally welcome. Topics include, but aren't limited to:</p>
+    <div class="topic-grid">
+      <div class="card"><div class="corner">Content</div><h3>What we teach</h3>
+        <ul>
+          <li>Rethinking learning goals in a discipline: what students still need to learn, and what matters less</li>
+          <li>AI literacy: what every graduate needs to know about AI</li>
+          <li>Career prospects for graduates in the age of AI</li>
+        </ul></div>
+      <div class="card"><div class="corner">Students</div><h3>How students learn</h3>
+        <ul>
+          <li>How students actually use AI to learn, and where it helps or gets in the way</li>
+          <li>Student agency, critical thinking, and over-reliance</li>
+        </ul></div>
+      <div class="card"><div class="corner">Teaching</div><h3>How we teach</h3>
+        <ul>
+          <li>Avoid, adopt, or adapt: deciding where AI belongs in a course</li>
+          <li>Assessment and academic integrity</li>
+          <li>Online and hybrid teaching</li>
+          <li>How AI is changing educators' work: roles, workload, and pressures</li>
+        </ul></div>
+      <div class="card"><div class="corner">Beyond the classroom</div><h3>Research, policy, and K-12</h3>
+        <ul>
+          <li>AI in research, by students and faculty</li>
+          <li>Policies, ethics, and access</li>
+          <li>The agency of teachers, faculty, and administrators in decisions about AI</li>
+          <li>AI in K-12 education</li>
+        </ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="goals">
   <div class="wrap">
     <div class="eyebrow">Goals</div>
     <h2>What we hope to accomplish</h2>
     <div class="grid">
-      <div class="card"><div class="num">01</div><h3>Spark cross-disciplinary conversation</h3><p>Bring together faculty and students from within and outside computing to discuss how AI is changing their fields.</p></div>
-      <div class="card"><div class="num">02</div><h3>Share practical experience</h3><p>Give faculty a forum to present how they use AI and computing in courses and research, including what has worked and what has not.</p></div>
+      <div class="card"><div class="num">01</div><h3>Spark cross-disciplinary conversation</h3><p>Bring together faculty, staff, and students from every discipline and institution to discuss how AI is changing what they teach, how their students learn, and how they teach.</p></div>
+      <div class="card"><div class="num">02</div><h3>Share practical experience</h3><p>Give faculty and teachers a forum to share their experiences with AI and computing in courses and research, including what has worked and what has not.</p></div>
       <div class="card"><div class="num">03</div><h3>Elevate student voices</h3><p>Include students as panelists and poster presenters, and recognize outstanding student work with poster awards.</p></div>
       <div class="card"><div class="num">04</div><h3>Connect institutional perspectives</h3><p>Hear from centers for teaching and learning about how universities are supporting faculty and students.</p></div>
-      <div class="card"><div class="num">05</div><h3>Strengthen collaboration across Michigan</h3><p>Build lasting connections among faculty, students, and staff at Michigan universities and colleges.</p></div>
+      <div class="card"><div class="num">05</div><h3>Strengthen collaboration across Michigan</h3><p>Build lasting connections among faculty, students, and staff at Michigan schools, colleges, and universities.</p></div>
       <div class="card"><div class="num">06</div><h3>Continue the work beyond the symposium</h3><p>Offer ongoing opportunities after the event for anyone who wants to keep going, from research collaborations to shared course projects.</p></div>
       <div class="card"><div class="num">07</div><h3>Expand access to AI resources</h3><p>Introduce national resources such as NAIRR and explain how to apply for and use them in teaching and research.</p></div>
     </div>
   </div>
 </section>
 
-<section id="program">
+<section id="program" class="alt">
   <div class="wrap">
     <div class="eyebrow">Program</div>
     <h2>What's planned</h2>
+    <p style="max-width:68ch;color:var(--muted);margin:14px 0 0">Our program will be responsive to your interests. We'll read every submission to the call for presentations and then organize them into panels, presentations, and discussions.</p>
     <div class="program">
-      <div class="item"><h3>Keynote address</h3><p>A leading educator and expert on AI in education opens the day with a talk on how AI and computing are reshaping learning, teaching, and research across disciplines.</p></div>
-      <div class="item"><h3>Panel: Faculty–student perspectives</h3><p>Faculty and students discuss how AI is changing the classroom from both sides: how instructors adapt courses and assessments, and how students use AI in learning and research.</p></div>
-      <div class="item"><h3>Panel: University-level perspectives</h3><p>Directors and staff from centers for teaching and learning share how their institutions support faculty and students, shape policy, and build AI literacy.</p></div>
-      <div class="item"><h3>Small-group discussions</h3><p>Participants break into small groups around shared interests. Possible topics include:</p>
-        <ul>
-          <li>AI-assisted teaching and learning</li>
-          <li>Academic integrity and responsible AI use</li>
-          <li>AI literacy and student preparedness</li>
-          <li>Computing for non-computing disciplines</li>
-          <li>Ethical considerations in AI-supported research</li>
-        </ul></div>
-      <div class="item"><h3>Faculty presentations</h3><p>Faculty present how they use AI and computing in their teaching and research, with examples of student work, course projects, and lessons learned.</p></div>
-      <div class="item"><h3>Student poster session <span class="tag">Awards</span></h3><p>Undergraduate and graduate students present posters on research and projects involving AI and computing in any discipline. Awards recognize outstanding work.</p></div>
+      <div class="item"><h3>Opening keynote</h3><p>The day opens with a look at recent advances in AI and what's coming next, and what these changes mean for education.</p></div>
+      <div class="item"><h3>Mini-panels</h3><p>Short panels with teachers, faculty, students, and administrators, each built around a topic. We'll form the panels from the submissions we receive.</p></div>
+      <div class="item"><h3>Small-group discussions</h3><p>Participants break into small groups around shared interests, drawing on the <a href="#topics">topics above</a> and the topics participants suggest.</p></div>
+      <div class="item"><h3>Individual presentations</h3><p>Short presentations, about 10 minutes each, on your experiences, research, or practice with AI. See the <a href="#topics">topics above</a> for ideas.</p></div>
+      <div class="item"><h3>Student poster session <span class="tag">Awards</span></h3><p>Undergraduate and graduate students present posters on research and projects involving AI and computing in any discipline. Awards recognize outstanding work.</p><p>To be sure of poster space, <a href="register-poster.html">register your poster</a> by March 15, 2027. Posters registered after that date are placed as space allows.</p></div>
       <div class="item"><h3>Snacks and lunch</h3><p>Provided for all registered participants.</p></div>
       <div class="item"><h3>National AI resources <span class="tag">Optional · 30 min</span></h3><p>After the symposium, an open session introduces national AI resources such as the National AI Research Resource (NAIRR): what's available, how to apply, and how to use them in your classroom and research.</p></div>
     </div>
-    <div class="note">Registration opens in January 2027. The detailed agenda, session times, and calls for faculty presentations and student posters are being finalized. Check back here for updates.</div>
+    <div class="honorarium">
+      <p>As a thank-you for your time and effort, we plan to offer a token honorarium to every selected presenter who is eligible to receive one.</p>
+      <a class="btn dark" href="call-for-presentations.html">Submit a proposal by February 28</a>
+    </div>
+    <div class="note">The call for presentations and panelists is open now until February 28, 2027. Student poster registration is open now; register by March 15, 2027 to be sure of poster space. The call for participation, for attendees, opens in February. The detailed agenda and session times will follow. Check back here for updates.</div>
   </div>
 </section>
 
-<section id="audience" class="alt">
+<section id="audience">
   <div class="wrap two">
     <div>
       <div class="eyebrow">Who should attend</div>
       <h2>Open to every discipline</h2>
     </div>
     <div>
-      <p>We expect about 150–200 participants, most of them students. The symposium is in person, and snacks and lunch are provided.</p>
+      <p>Attendance is free. We expect about 150–200 participants. The symposium is in person, and snacks and lunch are provided.</p>
       <div class="chips">
+        <span class="chip">Faculty in every discipline, whether or not they use AI</span>
         <span class="chip">Undergraduate and graduate students</span>
-        <span class="chip">Faculty across disciplines using AI and computing in their work</span>
         <span class="chip">Education researchers and instructional innovators</span>
         <span class="chip">Teaching and learning center staff</span>
-                <span class="chip">Students and faculty from other Michigan institutions</span>
+        <span class="chip">K-12 teachers and administrators</span>
+        <span class="chip">Students, faculty, and staff from institutions across Michigan</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="committees">
+  <div class="wrap">
+    <div class="eyebrow">Organizers</div>
+    <h2>The people behind the symposium</h2>
+    <p class="committee-intro">Our planning committee brings together education researchers, faculty from across disciplines, teaching and learning center leaders, and colleagues from the Michigan Department of Education.</p>
+
+    <div class="chair">
+      <div class="role">Symposium Chair</div>
+      <div class="name">Murali Mani</div>
+      <div class="aff">Professor, UM-Flint · PI, <a href="https://umresearcher.github.io/computingDisciplines/" target="_blank" rel="noopener">Ounces of Computing Project</a></div>
+    </div>
+
+    <div class="committee-grid">
+      <div class="committee">
+        <h3>Planning / Advisory Committee</h3>
+        <ul>
+          <li><b>Dr. Aman Yadav</b><span>Professor, College of Education, Michigan State University</span></li>
+          <li><b>Dr. Jennifer Fisch-Ferguson</b><span>Professor of English and Director, Center for Learning and Teaching, Mott Community College</span></li>
+          <li><b>Dr. Cheryl Wilson</b><span>Michigan Department of Education</span></li>
+          <li><b>Dr. Jonathan Bartels</b><span>Department of Education, UM-Flint</span></li>
+          <!-- STILL TO CONFIRM: once confirmed, delete this opening comment line and the closing marker below.
+          <li><b>[Name]</b><span>Student, Education, UM-Flint</span></li>
+          -->
+          <li><b>Sirajum Muneer</b><span>Graduate Student, UM-Flint</span></li>
+        </ul>
+      </div>
+      <div class="committee">
+        <h3>Local Organizing Committee</h3>
+        <ul>
+          <li><b>Laurel Ming</b><span>Administrative Manager, College of Innovation and Technology, UM-Flint</span></li>
+          <li><b>Thi Thanh Thuy Nguyen</b><span>Student Organizer, UM-Flint</span></li>
+          <li><b>Ameen Vathmattom Ashraf</b><span>Student Organizer, UM-Flint</span></li>
+        </ul>
       </div>
     </div>
   </div>
@@ -196,16 +346,18 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
 <section id="contact">
   <div class="wrap">
-    <div class="eyebrow">Organizers</div>
+    <div class="eyebrow">Contact</div>
     <h2>Questions or interested in presenting?</h2>
-    <p style="max-width:60ch;color:var(--muted)">Reach out to the organizing team. We'd love to hear from faculty who want to present, students with poster ideas, and partners interested in co-sponsoring.</p>
+    <p style="max-width:60ch;color:var(--muted)">To present or join a panel, submit a proposal through the <a href="call-for-presentations.html">call for presentations and panelists</a> by February 28, 2027. Students presenting a poster can <a href="register-poster.html">register it here</a>. For anything else, reach out to the organizing team.</p>
     <div class="people">
-      <div class="card person"><div class="role">Faculty lead</div><h3>Murali Mani</h3><a href="mailto:mmani@umich.edu">mmani@umich.edu</a></div>
+      <div class="card person"><div class="role">Symposium Chair</div><h3>Murali Mani</h3><a href="mailto:mmani@umich.edu">mmani@umich.edu</a></div>
+      <div class="card person"><div class="role">CIT Administrative Manager</div><h3>Laurel Ming</h3><a href="mailto:laurelmi@umich.edu">laurelmi@umich.edu</a></div>
       <div class="card person"><div class="role">Student organizer</div><h3>Thi Thanh Thuy Nguyen</h3><a href="mailto:ngthuy@umich.edu">ngthuy@umich.edu</a></div>
       <div class="card person"><div class="role">Student organizer</div><h3>Ameen Vathmattom Ashraf</h3><a href="mailto:ameenva@umich.edu">ameenva@umich.edu</a></div>
     </div>
   </div>
 </section>
+
 
 <footer>
   <div class="wrap">
@@ -213,6 +365,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <div>Hosted by the College of Innovation &amp; Technology</div>
   </div>
 </footer>
+
 
 </body>
 </html>
